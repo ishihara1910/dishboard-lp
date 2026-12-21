@@ -128,6 +128,11 @@ export function Contact() {
             {error && (
               <p className="text-red-500 text-sm">{error}</p>
             )}
+            <p className="text-xs text-muted-foreground">
+              お問い合わせの内容は、ご返信のためにのみ利用します。詳しくは
+              <a href="https://app.dish-board.com/privacy" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-foreground">プライバシーポリシー</a>
+              をご覧ください。
+            </p>
             <button
               type="submit"
               disabled={loading}
